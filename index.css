@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+.navbar {
+    background-color: #C4A484;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;  
+}
+
+.navbar ul li a {
+    display: inline-block;
+    color: black;
+    height: 20px;
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+}
+.navbar ul li a:hover {
+    transform: translateY(-3px) scale(1.1);
+    
+}
+.logo {
+    height: 60px;  
+}
+
+.frase {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 0;
+    text-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    font-family: 'Times New Roman', Times, serif;
+}
